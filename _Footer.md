@@ -75,3 +75,35 @@ Step 1: Multiplication → 2*5 = 10
 Step 2: Addition → 10+10 = 20
 
 Another: =(10+2)*5 = 60 (because brackets first).
+
+
+
+3. Logical Functions
+
+Logical functions in Excel help you make decisions based on conditions. They return TRUE or FALSE, or a value you choose.
+
+.  IF
+Checks a condition.
+
+Syntax: =IF(condition, value_if_true, value_if_false)
+
+Example: =IF(A1>50,"Pass","Fail")
+
+.  Nested IF
+Multiple IF functions inside one another.
+
+Example:
+=IF(A1>70,"Excellent",IF(A1>50,"Good","Poor"))
+
+.  IF AND
+All conditions must be TRUE.
+
+Example: =IF(AND(A1>50,B1>50),"Pass","Fail")
+
+.  IF OR
+At least one condition must be TRUE.
+
+Example: =IF(OR(A1>50,B1>50),"Pass","Fail")
+
+✅ Logical functions are useful for grading, decision-making, and data analysis.
+
