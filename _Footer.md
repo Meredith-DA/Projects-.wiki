@@ -6,19 +6,19 @@ Excel formulas follow specific rules so the computer can understand what you wan
 
 Cell references tell Excel where to look for data.
 
-Relative Reference (A1)
+- Relative Reference (A1)
 
 Changes when you copy the formula to another cell.
 
 Example: If =A1+B1 is copied down, it becomes =A2+B2.
 
-Absolute Reference ($A$1)
+- Absolute Reference ($A$1)
 
 Always stays the same, no matter where you copy it.
 
 Example: =$A$1+B1 will always use cell A1.
 
-Mixed Reference ($A1 or A$1)
+- Mixed Reference ($A1 or A$1)
 
 Locks either the row or the column.
 
