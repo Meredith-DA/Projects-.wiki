@@ -78,7 +78,7 @@ Another: =(10+2)*5 = 60 (because brackets first).
 
 
 
-3. Logical Functions
+4. Logical Functions
 
 Logical functions in Excel help you make decisions based on conditions. They return TRUE or FALSE, or a value you choose.
 
